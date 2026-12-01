@@ -1,0 +1,20 @@
+# Copyright (c) Lawrence Livermore National Security, LLC and other
+# Axom Project Contributors. See top-level LICENSE and COPYRIGHT
+# files for dates and other details.
+#
+# SPDX-License-Identifier: (BSD-3-Clause)
+
+coordsets:
+  coords:
+    type: explicit
+    values:
+      x: [-1.0, 1.0, 1.0, -1.0, -1.0, 1.0, 1.0, -1.0]
+      y: [-1.0, -1.0, 1.0, 1.0, -1.0, -1.0, 1.0, 1.0]
+      z: [-1.0, -1.0, -1.0, -1.0, 1.0, 1.0, 1.0, 1.0]
+topologies:
+  surface:
+    type: unstructured
+    coordset: coords
+    elements:
+      shape: quad
+      connectivity: [0, 3, 2, 1, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
